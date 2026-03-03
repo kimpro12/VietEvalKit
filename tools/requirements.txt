@@ -1,0 +1,8 @@
+# Offline-friendly install (NO network).
+#
+# Install a tiny `pytest` stub (console script named `pytest`) from a local wheel.
+# This is sufficient for this repo's tests and keeps the project fully offline.
+./tools/vendor/vietevalkit_pytest-0.1.0-py3-none-any.whl
+
+# Optional (if you prefer the real pytest and you have an offline wheel/cache):
+# pytest>=8.0
